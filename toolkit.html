@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Security Toolkit — Sentinel AI</title>
+<meta name="description" content="Free tools and a plain-language guide to checking your passwords, spotting phishing, and protecting yourself online.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <img src="logo-mark.png" alt="Sentinel AI logomark">
+      <span class="brand-word">SENTINEL <span>AI</span></span>
+    </a>
+    <nav class="main-nav" id="main-nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="toolkit.html" class="active">Toolkit</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary">Request a demo</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<div class="page-header">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="current">Toolkit</span></div>
+    <h1>Free tools, no account needed.</h1>
+    <p class="lede">These run entirely in your browser — nothing you type here is sent anywhere or stored. Use them to check yourself, then read the guide below for the habits that matter most.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Tool 01</span>
+      <h2>How strong is that password, really?</h2>
+      <p>This checks length and character variety against common patterns — it never leaves your browser, and we don't log it.</p>
+    </div>
+
+    <div class="tool-panel">
+      <div class="pw-input-row">
+        <input type="password" id="pw-input" placeholder="Type a password to test it" autocomplete="off" spellcheck="false">
+        <button type="button" class="pw-toggle" id="pw-toggle">Show</button>
+      </div>
+      <div class="meter-track"><div class="meter-fill" id="pw-meter"></div></div>
+      <div class="meter-label" id="pw-label">Start typing to see a live score.</div>
+      <ul class="pw-checks" id="pw-checks">
+        <li data-check="length">12+ characters</li>
+        <li data-check="upper">Upper &amp; lowercase</li>
+        <li data-check="number">Includes a number</li>
+        <li data-check="symbol">Includes a symbol</li>
+        <li data-check="common">Not a common password</li>
+        <li data-check="repeat">No obvious repeats</li>
+      </ul>
+      <p class="tool-disclaimer">A password manager that generates and stores long random passwords for you beats memorizing strong ones — worth adopting either way.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Tool 02</span>
+      <h2>Is this email actually phishing?</h2>
+      <p>Tick whatever applies to the message in front of you. This is a heuristic, not a verdict — when in doubt, verify through a channel you already trust, not the one the message gave you.</p>
+    </div>
+
+    <div class="tool-panel">
+      <ul class="check-list" id="phish-list">
+        <li>
+          <input type="checkbox" id="c1" data-weight="2">
+          <label for="c1"><span class="check-title">It creates urgency or fear</span><span class="check-sub">"Your account will be suspended," "unusual sign-in detected," a countdown timer.</span></label>
+        </li>
+        <li>
+          <input type="checkbox" id="c2" data-weight="2">
+          <label for="c2"><span class="check-title">The sender address looks slightly off</span><span class="check-sub">A misspelled domain, extra characters, or a free-mail address pretending to be a company.</span></label>
+        </li>
+        <li>
+          <input type="checkbox" id="c3" data-weight="2">
+          <label for="c3"><span class="check-title">It asks you to click a link to "verify" or "confirm"</span><span class="check-sub">Especially if it leads to a login page you weren't expecting.</span></label>
+        </li>
+        <li>
+          <input type="checkbox" id="c4" data-weight="1">
+          <label for="c4"><span class="check-title">Generic greeting</span><span class="check-sub">"Dear customer" instead of your actual name.</span></label>
+        </li>
+        <li>
+          <input type="checkbox" id="c5" data-weight="1">
+          <label for="c5"><span class="check-title">Unexpected attachment</span><span class="check-sub">A file you didn't ask for, especially .zip, .exe, or an "invoice" you don't recognize.</span></label>
+        </li>
+        <li>
+          <input type="checkbox" id="c6" data-weight="2">
+          <label for="c6"><span class="check-title">Asks for a password, card number, or one-time code directly</span><span class="check-sub">Legitimate services essentially never ask for this by email.</span></label>
+        </li>
+      </ul>
+      <div class="check-result" id="phish-result">Tick what applies — the read-out updates as you go.</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Tool 03</span>
+      <h2>Does this link look right?</h2>
+      <p>Paste a URL to run some quick structural checks. This looks at the text of the link only — it doesn't visit the site or scan it.</p>
+    </div>
+
+    <div class="tool-panel">
+      <div class="url-input-row">
+        <input type="text" id="url-input" placeholder="https://example.com/login" autocomplete="off" spellcheck="false">
+        <button type="button" class="btn btn-primary" id="url-check-btn">Check</button>
+      </div>
+      <div class="url-findings" id="url-findings"></div>
+      <p class="tool-disclaimer">For a real malware or reputation scan, use a dedicated service like <a href="https://www.virustotal.com" target="_blank" rel="noopener">VirusTotal</a> — that needs backend infrastructure this page intentionally doesn't try to fake.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">The guide</span>
+      <h2>The habits that actually move the needle.</h2>
+      <p>In order of impact, roughly — start from the top if you're only going to do a few of these.</p>
+    </div>
+
+    <div class="guide-list">
+      <details class="faq-item" open>
+        <summary>Turn on two-factor authentication (2FA)</summary>
+        <p>This is the single biggest upgrade most people can make. Even if a password leaks, 2FA stops most account takeovers cold. Use an authenticator app or a hardware key over SMS where you can — SMS can be intercepted via SIM-swapping.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Use a password manager</summary>
+        <p>Reusing passwords means one leaked site compromises every account using that password. A manager generates a unique long password per site and remembers them so you don't have to.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Keep software and devices updated</summary>
+        <p>Most real-world breaches exploit known, already-patched vulnerabilities — not novel attacks. Turning on automatic updates for your OS, browser, and apps closes that door with no ongoing effort.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Back up important data — and test the restore</summary>
+        <p>Follow the 3-2-1 rule: three copies, on two different types of storage, one of them off-site or offline. An untested backup is a guess, not a safety net — restore a file occasionally to confirm it actually works.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Slow down on urgency</summary>
+        <p>Almost every scam — phishing, fake tech support, romance scams, fraudulent invoices — relies on pushing you to act before you think. If a message is pressuring you to act immediately, that pressure is itself the warning sign.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Verify through a separate channel</summary>
+        <p>If your "bank," "boss," or "vendor" asks for money or credentials by email or text, confirm through a phone number or app you already know is real — never one the message itself provides.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Lock down your Wi-Fi and be wary of public networks</summary>
+        <p>Change default router passwords, use WPA3 or WPA2 encryption, and treat public Wi-Fi as untrusted — avoid logging into sensitive accounts on it without a VPN.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Know what to do if something goes wrong</summary>
+        <p>Change the affected password immediately (from a different, trusted device), enable 2FA if it wasn't already on, check for unfamiliar account activity, and tell your bank right away if payment details were involved.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta-banner">
+      <div>
+        <h2>Protecting more than yourself?</h2>
+        <p>These habits scale for one person. A team or a network needs continuous monitoring behind them too — that's what Sentinel does.</p>
+      </div>
+      <a href="contact.html" class="btn btn-primary">See how it works</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="brand">
+          <img src="logo-mark.png" alt="Sentinel AI logomark">
+          <span class="brand-word">SENTINEL <span>AI</span></span>
+        </a>
+        <p>Continuous threat detection and smart surveillance for teams who'd rather prevent the incident than write the postmortem.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="services.html">Threat detection</a>
+        <a href="services.html">Smart surveillance</a>
+        <a href="services.html">Incident response</a>
+        <a href="toolkit.html">Security toolkit</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <a href="mailto:arshkhvn1@gmail.com">arshkhvn1@gmail.com</a>
+        <a href="contact.html">Request a demo</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Sentinel AI. All rights reserved.</span>
+      <span>Built to defend, not just to alert.</span>
+      <span>Made by Arsh Khan · Sweden</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

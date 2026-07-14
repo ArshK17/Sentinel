@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sentinel AI — AI-Driven Threat Detection &amp; Smart Surveillance</title>
+<meta name="description" content="Sentinel AI watches your network and physical sites around the clock, flags real threats in seconds, and shows you exactly what it did about them.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <img src="logo-mark.png" alt="Sentinel AI logomark">
+      <span class="brand-word">SENTINEL <span>AI</span></span>
+    </a>
+    <nav class="main-nav" id="main-nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary">Request a demo</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="eyebrow">// always-on threat monitoring</span>
+      <h1>An AI that watches your systems so your team doesn't have to.</h1>
+      <p class="lede">Sentinel AI pairs smart surveillance with an automated defense layer, it scans traffic and camera feeds continuously, tells the difference between noise and a real intrusion, and acts before someone on your team even sees the alert.</p>
+      <div class="hero-actions">
+        <a href="contact.html" class="btn btn-primary">Request a demo</a>
+        <a href="services.html" class="btn btn-ghost">See what it monitors</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <span class="stat-num">24/7</span>
+          <span class="stat-label">ACTIVE MONITORING</span>
+        </div>
+        <div>
+          <span class="stat-num">&lt;3s</span>
+          <span class="stat-label">AVG. DETECTION TIME</span>
+        </div>
+        <div>
+          <span class="stat-num">100%</span>
+          <span class="stat-label">LOGGED &amp; AUDITABLE</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="radar-panel">
+      <div class="panel-head">
+        <span><span class="dot-live"></span>LIVE SCOPE</span>
+        <span>SECTOR 04</span>
+      </div>
+      <div class="radar-scope">
+        <svg viewBox="0 0 300 300" role="img" aria-label="Animated radar sweep representing continuous network monitoring">
+          <defs>
+            <linearGradient id="sweepGrad" gradientUnits="userSpaceOnUse" x1="150" y1="150" x2="150" y2="10">
+              <stop offset="0%" stop-color="#8fe3b0" stop-opacity="0.35"/>
+              <stop offset="100%" stop-color="#8fe3b0" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <circle cx="150" cy="150" r="140" fill="none" stroke="#3d5f59" stroke-width="1"/>
+          <circle cx="150" cy="150" r="100" fill="none" stroke="#3d5f59" stroke-width="1"/>
+          <circle cx="150" cy="150" r="60" fill="none" stroke="#3d5f59" stroke-width="1"/>
+          <line x1="10" y1="150" x2="290" y2="150" stroke="#3d5f59" stroke-width="1"/>
+          <line x1="150" y1="10" x2="150" y2="290" stroke="#3d5f59" stroke-width="1"/>
+
+          <g class="radar-sweep-group">
+            <path d="M150,150 L150,10 A140,140 0 0,1 205,32 Z" fill="url(#sweepGrad)"/>
+            <line x1="150" y1="150" x2="150" y2="10" stroke="#8fe3b0" stroke-width="1.5"/>
+          </g>
+
+          <circle class="blip b1" cx="95" cy="118" r="4" fill="#f2a65a"/>
+          <circle class="blip b2" cx="207" cy="92" r="4" fill="#f2a65a"/>
+          <circle class="blip b3" cx="175" cy="212" r="4" fill="#f2a65a"/>
+          <circle class="blip b4" cx="108" cy="205" r="4" fill="#f2a65a"/>
+
+          <circle cx="150" cy="150" r="3" fill="#edefe9"/>
+        </svg>
+      </div>
+      <div class="radar-log" data-radar-log>&gt; scanning perimeter nodes&hellip;</div>
+    </div>
+  </div>
+</section>
+
+<section class="trust-bar">
+  <div class="wrap">
+    <span class="eyebrow">Built for teams running</span>
+    <div class="trust-list">
+      <span>Data centers</span>
+      <span>Retail &amp; warehouse floors</span>
+      <span>SaaS infrastructure</span>
+      <span>Corporate campuses</span>
+      <span>Managed IT providers</span>
+    </div>
+  </div>
+</section>
+
+<section id="what-it-does">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">What Sentinel actually does</span>
+      <h2>Three jobs, one system: watch, decide, act.</h2>
+      <p>Most tools stop at the alert. Sentinel AI is built to close the loop — it sees the event, works out how serious it is, and takes the first response step automatically.</p>
+    </div>
+    <div class="grid-3">
+      <div class="feature-card">
+        <div class="glyph">◎</div>
+        <h3>Smart surveillance</h3>
+        <p>Camera feeds and access points are read by the same model that watches your network, so a badge swipe and a login attempt can be checked against each other in real time.</p>
+      </div>
+      <div class="feature-card">
+        <div class="glyph">◆</div>
+        <h3>Threat detection</h3>
+        <p>Sentinel learns what normal traffic looks like for your environment specifically, so it catches the quiet, unfamiliar behavior that signature-based tools wave through.</p>
+      </div>
+      <div class="feature-card">
+        <div class="glyph">▣</div>
+        <h3>Automated defense</h3>
+        <p>When something is confirmed malicious, Sentinel can isolate the device, revoke the session, or lock the door — then hand your team a clean incident report.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how-it-works">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">A real feed, not a mock-up</span>
+      <h2>This is what a normal night looks like.</h2>
+      <p>Every event Sentinel handles is logged in plain language, timestamped, and kept for audit — nothing is decided silently.</p>
+    </div>
+    <div class="log-feed">
+      <div class="log-line">
+        <span class="log-time">23:41:02</span>
+        <span class="log-tag scan">Scan</span>
+        <span class="log-msg">Routine sweep of east-wing access points — no anomalies found.</span>
+      </div>
+      <div class="log-line">
+        <span class="log-time">00:07:55</span>
+        <span class="log-tag warn">Flagged</span>
+        <span class="log-msg">Login attempt from an unrecognized device on the finance VLAN — held for verification.</span>
+      </div>
+      <div class="log-line">
+        <span class="log-time">00:08:03</span>
+        <span class="log-tag done">Resolved</span>
+        <span class="log-msg">Device did not match any known credential — session blocked, security lead notified.</span>
+      </div>
+      <div class="log-line">
+        <span class="log-time">02:15:40</span>
+        <span class="log-tag scan">Scan</span>
+        <span class="log-msg">Loading dock camera feed re-checked after motion trigger — confirmed delivery, no action needed.</span>
+      </div>
+      <div class="log-line">
+        <span class="log-time">04:52:11</span>
+        <span class="log-tag done">Report</span>
+        <span class="log-msg">Nightly summary compiled — 1 incident contained, 0 open items carried into the morning shift.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stat-band">
+  <div class="wrap">
+    <div class="stat-block">
+      <span class="stat-num">6,200+</span>
+      <span class="stat-label">EVENTS TRIAGED / DAY, TYPICAL SITE</span>
+    </div>
+    <div class="stat-block">
+      <span class="stat-num">92%</span>
+      <span class="stat-label">ALERTS RESOLVED W/O A HUMAN TOUCH</span>
+    </div>
+    <div class="stat-block">
+      <span class="stat-num">4 min</span>
+      <span class="stat-label">AVG. TIME TO CONTAINMENT</span>
+    </div>
+    <div class="stat-block">
+      <span class="stat-num">0</span>
+      <span class="stat-label">SILENT DECISIONS — EVERYTHING'S LOGGED</span>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <div class="wrap">
+    <div class="cta-banner">
+      <div>
+        <h2>See it read your own traffic.</h2>
+        <p>We'll run a live 20-minute walkthrough against a sample of your actual logs — no commitment required.</p>
+      </div>
+      <a href="contact.html" class="btn btn-primary">Book the walkthrough</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="brand">
+          <img src="logo-mark.png" alt="Sentinel AI logomark">
+          <span class="brand-word">SENTINEL <span>AI</span></span>
+        </a>
+        <p>Continuous threat detection and smart surveillance for teams who'd rather prevent the incident than write the postmortem.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="services.html">Threat detection</a>
+        <a href="services.html">Smart surveillance</a>
+        <a href="services.html">Incident response</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <a href="mailto:arshkhvn1@gmail.com">arshkhvn1@gmail.com</a>
+        <a href="contact.html">Request a demo</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Sentinel AI. All rights reserved.</span>
+      <span>Built to defend, not just to alert.</span>
+      <span>Made by Arsh Khan · Sweden</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
